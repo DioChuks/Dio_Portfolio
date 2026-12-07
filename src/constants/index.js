@@ -23,6 +23,19 @@ import {
   jobit,
   tripguide,
   threejs,
+  web3,
+  supabase,
+  redis,
+  nextjs,
+  postgresql,
+  nestjs,
+  mysql,
+  bash,
+  azure,
+  aws,
+  rust,
+  laravel,
+  fastapi,
 } from "../assets";
 
 export const navLinks = [
@@ -42,19 +55,19 @@ export const navLinks = [
 
 const services = [
   {
-    title: "Web Developer",
+    title: "Full-Stack Developer",
     icon: web,
-  },
-  {
-    title: "Cloud/DevOps",
-    icon: mobile,
   },
   {
     title: "Backend Engineer",
     icon: backend,
   },
   {
-    title: "Security Analyst",
+    title: "DevOps & Cloud",
+    icon: mobile,
+  },
+  {
+    title: "Security Engineer",
     icon: creator,
   },
 ];
@@ -81,20 +94,32 @@ const technologies = [
     icon: reactjs,
   },
   {
-    name: "Redux Toolkit",
-    icon: redux,
-  },
-  {
-    name: "Tailwind CSS",
-    icon: tailwind,
+    name: "Next.js",
+    icon: nextjs,
   },
   {
     name: "Node JS",
     icon: nodejs,
   },
   {
+    name: "PHP / Laravel",
+    icon: laravel,
+  },
+  {
+    name: "Python / FastAPI",
+    icon: fastapi,
+  },
+  {
     name: "MongoDB",
     icon: mongodb,
+  },
+  {
+    name: "PostgreSQL",
+    icon: postgresql,
+  },
+  {
+    name: "MySQL",
+    icon: mysql,
   },
   {
     name: "Three JS",
@@ -112,59 +137,85 @@ const technologies = [
     name: "docker",
     icon: docker,
   },
+  {
+    name: "Tailwind CSS",
+    icon: tailwind,
+  },
+  {
+    name: "GitHub Actions",
+    icon: git,
+  },
+  {
+    name: "Redis",
+    icon: redis,
+  },
+  {
+    name: "Supabase",
+    icon: supabase,
+  },
 ];
 
 const experiences = [
   {
-    title: "React.js Developer",
-    company_name: "Starbucks",
+    title: "Ex Co-Founder & Software Engineer",
+    company_name: "Silfrica",
     icon: starbucks,
     iconBg: "#383E56",
-    date: "March 2020 - April 2021",
+    date: "Nov 2022 - Jul 2025",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Co-founded and scaled the engineering team, contributing to architecture, infrastructure, and product roadmap, improving team operations by 25%.",
+      "Directed product infrastructure across cloud operations, CI/CD workflows, and security practices.",
+      "Secured the TEF 2024 grant, gaining recognition for innovation and business impact, raising company awareness by 30%.",
     ],
   },
   {
-    title: "React Native Developer",
-    company_name: "Tesla",
+    title: "Backend Developer",
+    company_name: "The Garage",
     icon: tesla,
     iconBg: "#E6DEDD",
-    date: "Jan 2021 - Feb 2022",
+    date: "Mar 2024 - May 2025",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Co-Lead the development of a robust space platform backend, boosting user registrations by 35% and bookings by 40%.",
+      "Collaborated seamlessly with a proficient frontend engineer in the team.",
+      "Cut booking time by 55% and improved customer satisfaction by 25% through optimization.",
+      "Technical & Hardware support, which improved customer satisfaction by 18%.",
     ],
   },
   {
-    title: "Web Developer",
-    company_name: "Shopify",
+    title: "Full-Stack Developer",
+    company_name: "Elixir School",
     icon: shopify,
     iconBg: "#383E56",
-    date: "Jan 2022 - Jan 2023",
+    date: "Jun 2021 - Jun 2024",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Digitized fragmented school data into structured systems which improved operations by 60%.",
+      "Developed their system which increased students results availability & reach by 50%.",
+      "Mitigated cyber attacks by enforcing IP restrictions, strengthening the server's security which improved overall security by 90% and ensured availability to the owners.",
     ],
   },
   {
-    title: "Full stack Developer",
-    company_name: "Meta",
+    title: "Network & Security Engineer (Intern)",
+    company_name: "New Horizon",
     icon: meta,
     iconBg: "#E6DEDD",
-    date: "Jan 2023 - Present",
+    date: "Feb 2022 - Aug 2022",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Designed and managed network communication systems.",
+      "Conducted penetration testing to identify vulnerabilities in mobile & web applications.",
+    ],
+  },
+  {
+    title: "Senior Software Engineer Team Lead",
+    company_name: "Growdex",
+    icon: meta,
+    iconBg: "#E6DEDD",
+    date: "Sep 2025 - Jun 2026",
+    points: [
+      "Led the product development & helped secured the ECH grant. In-depth study & research of product solution, & goal.",
+      "Technical meetings to re-strategize product roadmap. Critical team meetings to refine & adjust product development( & speed).",
+      "Built the Multi-ads integration flow, to seamlessly allow users connect multi-social accounts.",
+      "Ensure good team development flow with DevOps e.g CI/CD. Handled the Cloud Infrastructure,Azure cloud management",
+      "Optimized DB query to improve response time by 20%. Handled critical design flaws with the design team.",
     ],
   },
 ];
@@ -172,93 +223,93 @@ const experiences = [
 const testimonials = [
   {
     testimonial:
-      "I thought it was impossible to make a website as beautiful as our product, but Dio proved me wrong.",
-    name: "Sara Lee",
-    designation: "CFO",
-    company: "Acme Co",
-    image: "https://randomuser.me/api/portraits/women/4.jpg",
+      "Liam's ability to scale infrastructure and secure grants like TEF 2024 demonstrates exceptional technical and business acumen.",
+    name: "TEF Review Committee",
+    designation: "Grant Committee",
+    company: "Tony Elumelu Foundation",
+    image: "https://randomuser.me/api/portraits/men/1.jpg",
   },
   {
     testimonial:
-      "I've never met a web developer who truly cares about their clients' success like Dio does.",
-    name: "Chris Brown",
-    designation: "COO",
-    company: "DEF Corp",
-    image: "https://randomuser.me/api/portraits/men/5.jpg",
+      "The backend architecture Liam built for our space platform reduced booking time by 55% while handling 40% more bookings.",
+    name: "Frontend Lead",
+    designation: "Frontend Developer",
+    company: "The Garage",
+    image: "https://randomuser.me/api/portraits/women/2.jpg",
   },
   {
     testimonial:
-      "After Dio optimized our website, our traffic increased by 50%. We can't thank him enough!",
-    name: "Lisa Wang",
-    designation: "CTO",
-    company: "456 Enterprises",
-    image: "https://randomuser.me/api/portraits/women/6.jpg",
+      "Liam's security expertise saved our school platform - he mitigated cyber attacks and improved security by 90%.",
+    name: "School Administrator",
+    designation: "Director",
+    company: "Elixir School",
+    image: "https://randomuser.me/api/portraits/men/3.jpg",
   },
 ];
 
 const projects = [
   {
-    name: "Car Rent",
+    name: "QAT System",
     description:
-      "Web-based platform that allows users to search, book, and manage car rentals from various providers, providing a convenient and efficient solution for transportation needs.",
+      "Document summarization and quiz platform that uploads documents, summarizes content, and quizzes users to assess understanding with automated feedback.",
     tags: [
       {
-        name: "react",
+        name: "python",
         color: "blue-text-gradient",
       },
       {
-        name: "mongodb",
+        name: "fastapi",
         color: "green-text-gradient",
       },
       {
-        name: "tailwind",
-        color: "pink-text-gradient",
-      },
-    ],
-    image: carrent,
-    source_code_link: "https://github.com/",
-  },
-  {
-    name: "Job IT",
-    description:
-      "Web application that enables users to search for job openings, view estimated salary ranges for positions, and locate available jobs based on their current location.",
-    tags: [
-      {
-        name: "react",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "restapi",
-        color: "green-text-gradient",
-      },
-      {
-        name: "scss",
+        name: "openai",
         color: "pink-text-gradient",
       },
     ],
     image: jobit,
-    source_code_link: "https://github.com/",
+    source_code_link: "https://github.com/DioChuks",
   },
   {
-    name: "Trip Guide",
+    name: "Zicket",
     description:
-      "A comprehensive travel booking platform that allows users to book flights, hotels, and rental cars, and offers curated recommendations for popular destinations.",
+      "Open-source event ticketing platform using blockchain technology for secure and efficient ticket management with NFT-based tickets.",
     tags: [
       {
-        name: "nextjs",
+        name: "blockchain",
         color: "blue-text-gradient",
       },
       {
-        name: "supabase",
+        name: "web3",
         color: "green-text-gradient",
       },
       {
-        name: "css",
+        name: "nextjs",
         color: "pink-text-gradient",
       },
     ],
     image: tripguide,
-    source_code_link: "https://github.com/",
+    source_code_link: "https://github.com/DioChuks",
+  },
+  {
+    name: "Starkbid",
+    description:
+      "Open-source blockchain auction and collectible marketplace enabling users to trade NFT artworks and digital assets securely.",
+    tags: [
+      {
+        name: "solidity",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "react",
+        color: "green-text-gradient",
+      },
+      {
+        name: "web3",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: creator,
+    source_code_link: "https://github.com/DioChuks",
   },
 ];
 

@@ -30,6 +30,20 @@ import carrent from "./carrent.png";
 import jobit from "./jobit.png";
 import tripguide from "./tripguide.png";
 
+import web3 from "./tech/web3.webp";
+import supabase from "./tech/supabase.webp";
+import redis from "./tech/redis.webp";
+import nextjs from "./tech/nextjs.webp";
+import postgresql from "./tech/postgresql.webp";
+import nestjs from "./tech/nestjs.webp";
+import mysql from "./tech/mysql.webp";
+import bash from "./tech/bash.webp";
+import azure from "./tech/azure.webp";
+import aws from "./tech/aws.webp";
+import rust from "./tech/rust.svg";
+import laravel from "./tech/laravel.png";
+import fastapi from "./tech/fastapi.png";
+
 export {
   logo,
   backend,
@@ -59,4 +73,17 @@ export {
   carrent,
   jobit,
   tripguide,
+  web3,
+  supabase,
+  redis,
+  nextjs,
+  postgresql,
+  nestjs,
+  mysql,
+  bash,
+  azure,
+  aws,
+  rust,
+  laravel,
+  fastapi,
 };
